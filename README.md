@@ -128,7 +128,7 @@ When I'm not coding, I'm probably:
 <h3 align="center">📈 GitHub Stats</h3>
 
 <p align="center">
-<img height="165" alt="GitHub Stats" src="https://github-readme-stats-mu-taupe-65.vercel.app/api?username=AriesDjae&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" />
+<img height="165" alt="GitHub Stats" src="https://github-readme-stats-mu-taupe-65.vercel.app/api?username=AriesDjae&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
 <img height="165" alt="Top Languages" src="https://github-readme-stats-mu-taupe-65.vercel.app/api/top-langs?username=AriesDjae&layout=compact&theme=github_dark&hide_border=true&langs_count=6" />
 </p>
 <p align="center"><sub>Stats served from my own Vercel instance of <a href="https://github.com/AriesDjae/github-readme-stats">github-readme-stats</a>.</sub></p>
